@@ -209,6 +209,7 @@
             <a href="#achievements" class="hover:text-white transition-colors">Wins</a>
             <a href="#experience"   class="hover:text-white transition-colors">Experience</a>
             <a href="#publications" class="hover:text-white transition-colors">Publications</a>
+            <a href="#patents"      class="hover:text-white transition-colors">Patents</a>
             <a href="#skills"       class="hover:text-white transition-colors">Skills</a>
             <a href="#projects"     class="hover:text-white transition-colors">Projects</a>
             <a href="#education"    class="hover:text-white transition-colors">Education</a>
@@ -238,10 +239,12 @@
 
     <!-- ticker -->
     <div class="flex justify-center mb-10">
-        <div class="ticker-wrap px-6 py-3 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm max-w-4xl">
+        <div class="ticker-wrap px-6 py-3 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm max-w-5xl">
             <span class="text-white/55">🏆 <span class="text-white font-semibold">3rd Prize</span> — VEGATHON National Hackathon</span>
             <span class="text-white/20">·</span>
             <span class="text-white/55">📄 <span class="text-white font-semibold">2 Publications</span> — IEEE Xplore &amp; Elsevier</span>
+            <span class="text-white/20">·</span>
+            <span class="text-white/55">🔏 <span class="text-white font-semibold">Indian Patent Granted</span> — No. 599222</span>
             <span class="text-white/20">·</span>
             <span class="text-white/55">⚡ <span class="text-white font-semibold">Chairperson</span> — IEEE CAS SB TKMCE</span>
             <span class="text-white/20">·</span>
@@ -356,6 +359,60 @@
             <span class="text-[10px] font-bold tracking-widest text-indigo-400 bg-indigo-500/10 border border-indigo-500/25 px-3 py-1 rounded-full">FEB 2026 – PRESENT</span>
             <h3 class="text-lg font-bold mt-3 mb-2">Chairperson, IEEE CAS SB</h3>
             <p class="text-sm text-white/55 leading-relaxed">Leading IEEE Circuits and Systems Society Student Branch at TKMCE. FPGA prototyping workshops, analog/digital IC design initiatives.</p>
+        </div>
+
+        <!-- Patent GRANTED — full width -->
+        <div class="glass glass-hover glass-shine rounded-[28px] p-7 md:col-span-3 relative overflow-hidden border border-amber-500/30">
+            <div class="absolute -top-16 -right-16 w-56 h-56 bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="flex flex-col md:flex-row gap-6 items-start relative z-10">
+                <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-400 to-orange-500 flex items-center justify-center text-white text-2xl shrink-0 shadow-lg shadow-amber-500/20">
+                    <i class="fas fa-certificate"></i>
+                </div>
+                <div class="flex-grow">
+                    <div class="flex flex-wrap gap-2 mb-3">
+                        <span class="text-[10px] font-bold tracking-widest text-white bg-amber-500 px-3 py-1 rounded-full" style="animation: pulse-ring 2.4s ease-in-out infinite; box-shadow: 0 0 0 0 rgba(245,158,11,0.5);">PATENT GRANTED · AUG 2026</span>
+                        <span class="text-[10px] font-bold tracking-widest text-amber-400 border border-amber-500/30 bg-amber-500/10 px-3 py-1 rounded-full">Patent No. 599222</span>
+                        <span class="text-[10px] font-bold tracking-widest text-white/40 border border-white/10 bg-white/5 px-3 py-1 rounded-full">Intellectual Property India · 20 Years</span>
+                    </div>
+                    <h3 class="text-xl md:text-2xl font-bold mb-2 text-white leading-snug">A Method for Preparing a 3D-Printed Tablet with Drug Release Enhanced by Radiofrequency Application</h3>
+                    <p class="text-sm text-white/50 font-medium mb-3">Application No. 202541099334 · Filed: 14/10/2025 · Granted: 14/08/2026 · Applicant: Ayisha Sana P</p>
+                    <p class="text-sm text-white/60 leading-relaxed mb-4 max-w-4xl">A semisolid extrusion-based 3D printing method producing a multi-layered shell-core-shell tablet incorporating an RF susceptor (MWCNTs) and a thermo-responsive polymer (Poloxamer). Drug release is triggered wirelessly on-demand via a mobile-controlled RF signal — validated with statistically significant enhancement (p &lt; 0.01) over non-RF controls.</p>
+                    <div class="flex flex-wrap gap-2 items-center">
+                        <div class="flex gap-2">
+                            <span class="text-xs bg-white/6 border border-white/10 px-2.5 py-1 rounded-full text-white/50">3D Bioprinting</span>
+                            <span class="text-xs bg-white/6 border border-white/10 px-2.5 py-1 rounded-full text-white/50">RF Drug Delivery</span>
+                            <span class="text-xs bg-white/6 border border-white/10 px-2.5 py-1 rounded-full text-white/50">ESP8266</span>
+                            <span class="text-xs bg-white/6 border border-white/10 px-2.5 py-1 rounded-full text-white/50">MWCNTs</span>
+                        </div>
+                        <span class="text-xs text-white/30 italic ml-auto">Inventor #8 of 10 · Ayisha Sana P, Khadeeja Thanha K P, Abey Joseph, Nigina Gopinath, Dr. Baiju Govindan Nair, Dr. Naseef P P, Ajesh J S, <strong class="text-white/50">Muhammed Ameen P M</strong>, Lubaib P, Dr. Kannissery Pramod</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Patent FILED -->
+        <div class="glass glass-hover glass-shine rounded-[28px] p-7 md:col-span-3 relative overflow-hidden border border-sky-500/25">
+            <div class="flex flex-col md:flex-row gap-6 items-start">
+                <div class="w-14 h-14 rounded-2xl bg-sky-500/20 flex items-center justify-center text-sky-400 text-2xl shrink-0">
+                    <i class="fas fa-file-signature"></i>
+                </div>
+                <div class="flex-grow">
+                    <div class="flex flex-wrap gap-2 mb-3">
+                        <span class="text-[10px] font-bold tracking-widest text-sky-400 border border-sky-500/30 bg-sky-500/10 px-3 py-1 rounded-full">PATENT FILED · UNDER EXAMINATION</span>
+                        <span class="text-[10px] font-bold tracking-widest text-white/40 border border-white/10 bg-white/5 px-3 py-1 rounded-full">App. No. 202541055729</span>
+                        <span class="text-[10px] font-bold tracking-widest text-white/40 border border-white/10 bg-white/5 px-3 py-1 rounded-full">Intellectual Property India</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-white">Moisture-Responsive System and Method for Sequential Multi-Drug Delivery</h3>
+                    <p class="text-sm text-white/50 font-medium mb-3">Filed: 10/06/2025 · Published: 13/06/2025 · Reply to FER Filed: 05/03/2026 · Field: Bio-Medical Engineering</p>
+                    <p class="text-sm text-white/60 leading-relaxed mb-4 max-w-4xl">A wearable patch device with a moisture sensor and dual-actuator system for autonomous sequential drug dispensing, controlled by a wireless mobile interface. The microcontroller executes a moisture-threshold-based actuation sequence without relying on additional sensor data after initial detection.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs bg-white/6 border border-white/10 px-2.5 py-1 rounded-full text-white/50">Wearable Patch</span>
+                        <span class="text-xs bg-white/6 border border-white/10 px-2.5 py-1 rounded-full text-white/50">IoT Drug Delivery</span>
+                        <span class="text-xs bg-white/6 border border-white/10 px-2.5 py-1 rounded-full text-white/50">Microcontroller</span>
+                        <span class="text-xs bg-white/6 border border-white/10 px-2.5 py-1 rounded-full text-white/50">Wireless Control</span>
+                    </div>
+                </div>
+            </div>
         </div>
 
     </div>
@@ -544,6 +601,90 @@
                 </div>
             </div>
         </div>
+    </div>
+</section>
+
+<!-- ═══════ PATENTS ═══════ -->
+<section id="patents" class="mb-28">
+    <h2 class="section-heading mb-8">Intellectual Property</h2>
+
+    <div class="space-y-5">
+
+        <!-- GRANTED PATENT -->
+        <div class="glass glass-hover glass-shine rounded-[28px] p-8 md:p-10 relative overflow-hidden group border border-amber-500/30">
+            <div class="absolute -top-20 -right-20 w-64 h-64 bg-amber-500/10 rounded-full blur-3xl group-hover:bg-amber-500/15 transition-all duration-500 pointer-events-none"></div>
+            <div class="flex flex-col md:flex-row gap-7 items-start relative z-10">
+                <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-400 to-orange-500 flex items-center justify-center text-white text-2xl shrink-0 shadow-lg shadow-amber-500/20">
+                    <i class="fas fa-certificate"></i>
+                </div>
+                <div class="flex-grow">
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="text-[10px] font-bold tracking-widest text-black bg-amber-400 px-3 py-1 rounded-full">✓ PATENT GRANTED</span>
+                        <span class="text-[10px] font-bold tracking-widest text-amber-400 border border-amber-500/30 bg-amber-500/10 px-3 py-1 rounded-full">Patent No. IN599222 B1</span>
+                        <span class="text-[10px] font-bold tracking-widest text-white/40 border border-white/10 bg-white/5 px-3 py-1 rounded-full">Intellectual Property India</span>
+                        <span class="text-[10px] font-bold tracking-widest text-white/40 border border-white/10 bg-white/5 px-3 py-1 rounded-full">20-Year Term from Oct 2025</span>
+                    </div>
+                    <h3 class="text-xl md:text-2xl font-bold mb-2 text-white leading-tight">A Method for Preparing a 3D-Printed Tablet with Drug Release Enhanced by Radiofrequency Application</h3>
+                    <p class="text-sm text-white/50 font-medium mb-4">Application No. 202541099334 · Filed: 14/10/2025 · Date of Grant: <strong class="text-amber-400">14/08/2026</strong> · Field: Polymer Technology / Pharmaceutical Engineering</p>
+                    <p class="text-sm text-white/60 mb-5 leading-relaxed max-w-4xl">A semisolid extrusion 3D printing method producing a multi-layered shell-core-shell pharmaceutical tablet. The inner core incorporates Multi-Walled Carbon Nanotubes (MWCNTs) as an RF susceptor and Poloxamer as a thermo-responsive polymer — enabling precisely timed, wirelessly triggered, on-demand drug release via a mobile-controlled 433 MHz RF transmitter. Statistically significant enhancement confirmed (p &lt; 0.01) vs. passive release.</p>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-5">
+                        <div class="bg-white/5 border border-white/8 rounded-xl px-3 py-2 text-center">
+                            <p class="text-base font-black text-amber-400">599222</p>
+                            <p class="text-[10px] text-white/40 mt-0.5">Patent No.</p>
+                        </div>
+                        <div class="bg-white/5 border border-white/8 rounded-xl px-3 py-2 text-center">
+                            <p class="text-base font-black text-white">20 yrs</p>
+                            <p class="text-[10px] text-white/40 mt-0.5">Protection Term</p>
+                        </div>
+                        <div class="bg-white/5 border border-white/8 rounded-xl px-3 py-2 text-center">
+                            <p class="text-base font-black text-white">10</p>
+                            <p class="text-[10px] text-white/40 mt-0.5">Inventors</p>
+                        </div>
+                        <div class="bg-white/5 border border-white/8 rounded-xl px-3 py-2 text-center">
+                            <p class="text-base font-black text-white">5</p>
+                            <p class="text-[10px] text-white/40 mt-0.5">Claims</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap gap-2 items-center">
+                        <div class="flex gap-2 flex-wrap">
+                            <span class="text-xs bg-white/6 border border-white/10 px-2.5 py-1 rounded-full text-white/50">3D Bioprinting</span>
+                            <span class="text-xs bg-white/6 border border-white/10 px-2.5 py-1 rounded-full text-white/50">RF-Triggered Drug Delivery</span>
+                            <span class="text-xs bg-white/6 border border-white/10 px-2.5 py-1 rounded-full text-white/50">MWCNTs</span>
+                            <span class="text-xs bg-white/6 border border-white/10 px-2.5 py-1 rounded-full text-white/50">ESP8266</span>
+                            <span class="text-xs bg-white/6 border border-white/10 px-2.5 py-1 rounded-full text-white/50">Polymer Technology</span>
+                        </div>
+                    </div>
+                    <p class="text-xs text-white/30 italic mt-4">Inventors: Ayisha Sana P, Khadeeja Thanha K P, Abey Joseph, Nigina Gopinath, Dr. Baiju Govindan Nair, Dr. Naseef P P, Ajesh J S, <strong class="text-white/45">Muhammed Ameen P M</strong>, Lubaib P, Dr. Kannissery Pramod</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- FILED PATENT -->
+        <div class="glass glass-hover glass-shine rounded-[28px] p-8 relative overflow-hidden group border border-sky-500/25">
+            <div class="absolute -top-16 -right-16 w-52 h-52 bg-sky-500/10 rounded-full blur-3xl group-hover:bg-sky-500/15 transition-all duration-500 pointer-events-none"></div>
+            <div class="flex flex-col md:flex-row gap-7 items-start relative z-10">
+                <div class="w-14 h-14 rounded-2xl bg-sky-500/20 flex items-center justify-center text-sky-400 text-2xl shrink-0">
+                    <i class="fas fa-file-signature"></i>
+                </div>
+                <div class="flex-grow">
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="text-[10px] font-bold tracking-widest text-sky-400 border border-sky-500/30 bg-sky-500/10 px-3 py-1 rounded-full">FILED · UNDER EXAMINATION</span>
+                        <span class="text-[10px] font-bold tracking-widest text-white/40 border border-white/10 bg-white/5 px-3 py-1 rounded-full">App. No. 202541055729</span>
+                        <span class="text-[10px] font-bold tracking-widest text-white/40 border border-white/10 bg-white/5 px-3 py-1 rounded-full">Bio-Medical Engineering</span>
+                    </div>
+                    <h3 class="text-xl md:text-2xl font-bold mb-2 text-white leading-tight">Moisture-Responsive System and Method for Sequential Multi-Drug Delivery</h3>
+                    <p class="text-sm text-white/50 font-medium mb-4">Filed: 10/06/2025 · Published: 13/06/2025 · Reply to FER: 05/03/2026 · Applicant: Khadeeja Thanha K P</p>
+                    <p class="text-sm text-white/60 mb-5 leading-relaxed max-w-4xl">A wearable patch device integrating a moisture sensor, dual-actuator drug reservoirs, a microcontroller, and a wireless communication module. Upon detecting moisture at the application site, the external mobile interface determines a threshold-based actuation sequence for sequential multi-drug dispensing — executing autonomously without further sensor input after initial detection.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs bg-white/6 border border-white/10 px-2.5 py-1 rounded-full text-white/50">Wearable Medical Device</span>
+                        <span class="text-xs bg-white/6 border border-white/10 px-2.5 py-1 rounded-full text-white/50">Moisture-Triggered Actuation</span>
+                        <span class="text-xs bg-white/6 border border-white/10 px-2.5 py-1 rounded-full text-white/50">Sequential Drug Delivery</span>
+                        <span class="text-xs bg-white/6 border border-white/10 px-2.5 py-1 rounded-full text-white/50">Wireless IoT</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
     </div>
 </section>
 
@@ -736,7 +877,6 @@
 
         <div class="space-y-3">
             <div class="glass glass-hover glass-shine rounded-[24px] p-5 flex items-center gap-4 relative overflow-hidden border border-accent/15">
-                <div class="absolute top-0 right-0 bg-accent text-white text-[9px] font-black px-2.5 py-1 rounded-bl-xl tracking-wider">NEW</div>
                 <div class="w-11 h-11 rounded-xl bg-white/8 border border-white/10 flex items-center justify-center text-lg shrink-0"><i class="fas fa-certificate text-accent"></i></div>
                 <div>
                     <h3 class="text-sm font-bold">Embedded Systems using C</h3>
